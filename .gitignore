@@ -1,0 +1,27 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Application secrets
+application-secret.yml
+application-secret.properties
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Java build output
+target/
