@@ -6,6 +6,11 @@
 *.tfplan
 crash.log
 
+# Terraform variable files
+*.tfvars
+!*.tfvars.example
+
+
 # Credentials and environment files
 .env
 .env.*
@@ -25,3 +30,6 @@ application-secret.properties
 
 # Java build output
 target/
+
+
+
