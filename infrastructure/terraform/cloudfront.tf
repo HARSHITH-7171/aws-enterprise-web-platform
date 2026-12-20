@@ -8,7 +8,7 @@ resource "aws_cloudfront_distribution" "application" {
   price_class     = "PriceClass_100"
 
   origin {
-    domain_name = "enterprise-web-alb-1002284453.ap-south-1.elb.amazonaws.com"
+    domain_name = aws_lb.application.dns_name
     origin_id   = "enterprise-web-alb"
 
     custom_origin_config {
